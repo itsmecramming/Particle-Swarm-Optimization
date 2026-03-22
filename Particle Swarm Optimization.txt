@@ -1,0 +1,7 @@
+Algorithm: Particle Swarm Optimization (PSO)
+
+Description:
+Particle Swarm Optimization is a computational optimization technique inspired by the social behavior of bird flocking, fish schooling, or insect swarming. The algorithm initializes a population of candidate solutions called "particles" that move across a multi-dimensional search space to find the global optimum. The movement of each particle is influenced by its own best-known local position (cognitive learning) as well as the overall best-known position discovered by the entire swarm (social learning). Through iterative mathematical updates to the particle's velocity and position, the swarm collaboratively converges toward the optimal solution.
+
+Real-World Example:
+Power Grid Load Balancing: PSO is used to efficiently distribute power in a smart grid system. The swarm represents different configurations of power distribution from multiple generators to consumers. As particles "fly" through the search space, they communicate with each other to find the best configuration that minimizes power loss and generation costs while meeting consumer demand, quickly adapting as real-time node demands shift.
